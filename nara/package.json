@@ -20,7 +20,7 @@
     "firebase": "^12.0.0",
     "jose": "^6.0.12",
     "lucide-react": "^0.525.0",
-    "next": "15.4.3",
+    "next": "15.4.10",
     "pusher": "^5.2.0",
     "pusher-js": "^8.4.0",
     "radix-ui": "^1.4.2",
